@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983124182401",
+    "project_id": "complaint-register-c331a",
+    "storage_bucket": "complaint-register-c331a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983124182401:android:5aff13a21344a1d8509480",
+        "android_client_info": {
+          "package_name": "com.example.complaintreg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJjcb7NjaAm7RAGDSmkpCWJ606C1C_aT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
